@@ -2,8 +2,8 @@
 # frozen_string_literal: true
 
 cask "drawstate" do
-  version "1.0.5"
-  sha256 "dd3d6666b79bf22f8bc0aa38fbe2dc7bf618c76779af01e4a5380681c34217aa"
+  version "1.0.17"
+  sha256 "a453963ce0cb9f339e4afa5b13f33673a5d38c88d548184051bff80d0deda095"
 
   url "https://github.com/Kian-hdr/Drawstate/releases/download/v#{version}/Drawstate-#{version}.dmg"
   name "Drawstate"
